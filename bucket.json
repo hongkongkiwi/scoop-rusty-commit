@@ -1,0 +1,10 @@
+{
+    "name": "rusty-commit",
+    "description": "Scoop bucket for Rusty Commit - AI-powered commit message generator",
+    "homepage": "https://github.com/hongkongkiwi/rusty-commit",
+    "license": "MIT",
+    "autoupdate": {
+        "url": "https://github.com/hongkongkiwi/rusty-commit/releases/latest",
+        "regex": "tag/v([\\d.]+)"
+    }
+}
